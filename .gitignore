@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+*.class
+
+# IDE
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.metadata/
+bin/
+.eclipse/
+
+# MCreator
+.mcreator/
+*.mcreator
+mcreator.gradle
+capture.gradle
+
+# Run
+run/
+runclient*.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+libs/*.jar

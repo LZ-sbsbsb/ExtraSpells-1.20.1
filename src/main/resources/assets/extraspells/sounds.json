@@ -1,0 +1,71 @@
+{
+  "spell.armor_piercing_missile": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.chargable_strike.start": {
+    "sounds": []
+  },
+  "spell.chargable_strike.loop": {
+    "sounds": ["ebwizardry:lightning_ray_loop"]
+  },
+  "spell.chargable_strike.end": {
+    "sounds": ["ebwizardry:lightning_ray_start"]
+  },
+  "spell.magic_shield.start": {
+    "sounds": []
+  },
+  "spell.magic_shield.loop": {
+    "sounds": ["ebwizardry:small_aura_loop"]
+  },
+  "spell.magic_shield.end": {
+    "sounds": ["ebwizardry:conjure"]
+  },
+  "spell.advanced_return": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.hunters_revenge": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.magical_offence": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.pacifism": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.photosynthesis": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.return": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.scale_bless": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.solid_core": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.super_jump": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.surface_teleport": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.thief_bless": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.time_manipulator.day": {
+    "sounds": ["ebwizardry:effect1"]
+  },
+  "spell.time_manipulator.night": {
+    "sounds": ["ebwizardry:effect2"]
+  },
+  "spell.time_travel": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.tribal_bless": {
+    "sounds": ["ebwizardry:buff"]
+  },
+  "spell.vampirism": {
+    "sounds": ["ebwizardry:buff"]
+  }
+}
